@@ -38,7 +38,6 @@ class CompositeDependencySource:
             dependency_sources=[
                 s.__get__(instance, owner) for s in self.dependency_sources
             ],
-            number=self.number,
         )
 
     def __call__(self, *args: Any, **kwargs: Any) -> Any:
