@@ -23,9 +23,9 @@ class BaseScope(Enum):
 
 class Scope(BaseScope):
     RUNTIME = new_scope("RUNTIME", skip=True)
+    REQUEST = new_scope("REQUEST")
     APP = new_scope("APP")
     SESSION = new_scope("SESSION", skip=True)
-    REQUEST = new_scope("REQUEST")
     ACTION = new_scope("ACTION")
     STEP = new_scope("STEP")
 
