@@ -113,7 +113,7 @@ class Provider(BaseProvider):
                 self.decorators.append(source)
             if isinstance(source, ContextVariable):
                 if source.scope is None:
-                    raise NoScopeSetInContextError(
+                    raise NoScopeSetInProvideError(
                         self._provides_name(source),
                         self._name(),
                     )
