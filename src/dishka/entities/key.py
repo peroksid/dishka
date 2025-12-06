@@ -48,3 +48,5 @@ def hint_to_dependency_key(hint: Any) -> DependencyKey:
     if from_component is None:
         return DependencyKey(args[0], None)
     return DependencyKey(args[0], from_component.component)
+
+class DependencyKey(): ...
